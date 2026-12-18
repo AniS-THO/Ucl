@@ -26,13 +26,17 @@ jobs:
 
       - name: Install web dependencies & build
         run: |
-          npm install
+          ls -la
+          cat package.json
+          npm install --no-audit --no-fund
           npm run build
 
       - name: Configure Capacitor Android project
         run: |
           npm install --no-save @capacitor/core @capacitor/cli @capacitor/android
-          npx cap add android
+          if [ ! -d "android" ]; then
+            npx cap add android
+          fi
           npx cap sync android
 
       - name: Build Android Debug APK
