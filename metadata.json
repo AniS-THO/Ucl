@@ -1,0 +1,6 @@
+{
+  "name": "EuroDraw",
+  "description": "Interactive Champions League League Phase (Swiss-format) tournament draw generator with custom team entry, 4-pot seeding, country protection, live draw ceremony, opponent matrix, and matchday calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

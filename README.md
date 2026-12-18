@@ -1,11 +1,30 @@
-<div align="center">
+# EuroDraw — Champions League Format Draw & Knockout App
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A custom Swiss-format League Phase tournament draw app (36, 24, 16, or 12 teams) with 4 seeded pots, country protection, live animated draw stage, opponent matrix, matchday score tracking, live standings, and a paired Knockout Phase bracket (Play-offs, Round of 16, Quarter-finals, Semi-finals, and Final).
 
-  <h1>Built with AI Studio</h2>
+## Get It on Android
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### Option 1: Download the Android `.apk` from GitHub
+1. Push this repository to GitHub.
+2. Open the **Actions** tab in your GitHub repository.
+3. Click the latest **Build Android APK** workflow run (it runs automatically on push to `main`).
+4. Under **Artifacts**, download **`EuroDraw-Android-APK`** and unzip it to get **`app-debug.apk`**.
+5. Share `app-debug.apk` with friends — on Android they tap the file to install it. (Android may ask to allow installing apps from that browser/file manager.)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### Option 2: Install Directly from the Browser (Works Offline)
+1. Open the app URL in **Chrome** on Android (or Safari on iPhone/iPad).
+2. Tap **Install App** at the bottom of the screen, or open the browser menu and select **Install app** / **Add to Home screen**.
+3. EuroDraw launches full-screen and saves all your teams, scores, and draws offline on your device.
 
-</div>
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+To build the production web bundle:
+
+```bash
+npm run build
+```
